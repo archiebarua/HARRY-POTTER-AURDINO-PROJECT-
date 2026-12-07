@@ -1,3 +1,5 @@
+![Entire Screen - Screencastify - March 31, 2026 5_37 PM (1)](PHOTOS&VIDEOS/savingbuckbeak.png)
+
 # Hello! Welcome to Archie and Maya's Code & Fab Interactive Project!!
 
 Here we will collaborate on code and design, as well as store our files and documentation.
@@ -14,5 +16,5 @@ In this Github repo, you can find all of our documentation, progress photos, and
 ## [Check out our ArtStation here!](https://www.artstation.com/artwork/5eK2AO)
 
 
-### [Check out our Project Slides here!](https://github.com/archiebarua/HARRY-POTTER-AURDINO-PROJECT-/blob/main/DOCUMENTATION/Mayarchie%20Slides%20project%202.pdf))
+### [Check out our Project Slides here!](https://github.com/archiebarua/HARRY-POTTER-AURDINO-PROJECT-/blob/main/DOCUMENTATION/Mayarchie%20Slides%20project%202.pdf)
 
