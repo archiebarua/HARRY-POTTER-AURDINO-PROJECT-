@@ -133,7 +133,7 @@ void gavel() {
   if (digitalRead(gavelButton) == HIGH) {
     myservo.write(0);
     digitalWrite(gavelLED, LOW);
-    pumpkinPatch();
+    //pumpkinPatch();
   } else {
     myservo.write(180);
   }
@@ -232,14 +232,23 @@ void loop() {
     delay(200);
     digitalWrite(ledPin, LOW);
     delay(200);
+    approach();
   }
-  approach();
-  // if the user did the first interaction, the rest of them become available to interact with!
-  if (storyProgress >= 50) {
-    wand();
-    gavel();
-    pumpkinPatch();
-    //timeTurner(); (not needed)
+
+  else if (storyProgress == 50) {
+    // Stage 1: Wait for Wand button
+    wand();     // Inside wand(), set storyProgress = 100 when pressed
+  } 
+  else if (storyProgress == 100) {
+    // Stage 2: Wait for Gavel button
+    gavel();    // Inside gavel(), set storyProgress = 150 when pressed
+  } 
+  else if (storyProgress == 150) {
+    // Stage 3: Wait for Pumpkin button
+    pumpkinPatch(); // Inside pumpkinPatch(), set storyProgress = 200 & call timeTurner()
+  }
+  else if (storyProgress == 200) {
+    timeTurner();
   }
 
 }
