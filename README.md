@@ -11,8 +11,8 @@ Inspired by the third film of the Harry Potter series, this project delves into 
 
 In this Github repo, you can find all of our documentation, progress photos, and Arduino code! This took us nearly two months to complete, from ideating and brainstorming the story progression and interactions, to building and painting the exterior. We playtested this project countless times with each other, as well as with many of those in our class as well, and learned a lot on the way to finishing.
 
-## [Check out our ArtStation here!]([https://mayasportfolio.nekoweb.org/index.html](https://www.artstation.com/artwork/5eK2AO))
+## [Check out our ArtStation here!](https://www.artstation.com/artwork/5eK2AO)
 
 
-## [Check out our Project Slides here!](DOCUMENTATION/Mayarchie Slides project 2.pdf)
+## [Check out our Project Slides here!]([DOCUMENTATION/Mayarchie Slides project 2.pdf](https://github.com/archiebarua/HARRY-POTTER-AURDINO-PROJECT-/blob/main/DOCUMENTATION/Mayarchie%20Slides%20project%202.pdf))
 
