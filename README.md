@@ -14,5 +14,5 @@ In this Github repo, you can find all of our documentation, progress photos, and
 ## [Check out our ArtStation here!](https://www.artstation.com/artwork/5eK2AO)
 
 
-## [Check out our Project Slides here!]([DOCUMENTATION/Mayarchie Slides project 2.pdf](https://github.com/archiebarua/HARRY-POTTER-AURDINO-PROJECT-/blob/main/DOCUMENTATION/Mayarchie%20Slides%20project%202.pdf))
+### [Check out our Project Slides here!](https://github.com/archiebarua/HARRY-POTTER-AURDINO-PROJECT-/blob/main/DOCUMENTATION/Mayarchie%20Slides%20project%202.pdf))
 
