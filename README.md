@@ -1,9 +1,9 @@
 # Hello! Welcome to Archie and Maya's Code & Fab Interactive Project!!
-![Entire Screen - Screencastify - March 31, 2026 5_37 PM (1)](PHOTOSandVIDEOS/savingbuckbeak.png)
+![savingbuckbeak](PHOTOSandVIDEOS/savingbuckbeak.png)
 
 Here we will collaborate on code and design, as well as store our files and documentation.
 
-![Entire Screen - Screencastify - March 31, 2026 5_37 PM (1)](PHOTOSandVIDEOS/IMG_4464-ezgif.com-optimize.gif)
+![enclosuregif](PHOTOSandVIDEOS/IMG_4464-ezgif.com-optimize.gif)
 
 ### Saving Buckbeak is a fairytale story told through the magical enclosure and interactions of our Fall 2026 Code & Fab project!
 Inspired by the third film of the Harry Potter series, this project delves into the story of the mighty bird that saved the golden trio and how they were able to return the favor!
